@@ -1,0 +1,4 @@
+[submodule "firmware/lib/OpenMRN"]
+	path = firmware/lib/OpenMRN
+	url = https://github.com/bakerstu/openmrn.git
+	branch = master

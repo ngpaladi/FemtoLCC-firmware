@@ -1,0 +1,17 @@
+# ESP-IDF build outputs
+firmware/build/
+firmware/sdkconfig
+firmware/dependencies.lock
+firmware/managed_components/
+
+# Python virtual environment created by IDF
+firmware/.venv/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
